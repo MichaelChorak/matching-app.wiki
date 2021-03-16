@@ -51,7 +51,7 @@ module.exports = {
     ],
 };
 ```
-`postcss input.css > output.css`
+`postcss input.css > output.css`  
 Dit gebeurt in de command line, er wordt dus van de input.css file een nieuwe file gemaakt output.css waarin de minified css instaat.
 
 

@@ -59,7 +59,7 @@ Dit gebeurt in de command line, er wordt dus van de input.css file een nieuwe fi
 _Bronnen_  
 [Minification](https://www.imperva.com/learn/performance/minification/)  
 [UglifyJs with node](https://blog.kevinchisholm.com/javascript/node-js/getting-started-with-the-uglify-js-node-js-module/)  
-[cssnano](https://cssnano.co/docs/Introduction/)
+[cssnano](https://cssnano.co/docs/Introduction/)  
 [postcss](https://www.toptal.com/front-end/postcss-sass-new-play-date)
 
 

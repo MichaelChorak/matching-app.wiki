@@ -31,7 +31,7 @@ console.log(result.code);
 ```  
 In het voorbeeld hierboven wordt in de tweede regel:  
 `var result = UglifyJS.minify("file-1.js");`  
-file-1.js wordt hier ge-minifyd.
+`file-1.js` wordt hier ge-minifyd.
 Het enige wat nog mist is code die de geminifyde versie in een nieuw bestand zet, zodat we beiden versies in ons bezit hebben.
 
 ***

@@ -3,3 +3,6 @@ Een matching-app waarmee je gerechten / recepten kan delen met anderen. Als gebr
 
 Vereisten:
 - Je kan per dag met maximaal 3 andere gebruikers matchen
+
+### Doelgroep
+Onze doelgroep is mensen die houden van eten het delen van lekkere gerechten.

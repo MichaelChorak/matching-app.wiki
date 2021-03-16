@@ -1,4 +1,4 @@
-EJS 
+**EJS **
 + Most of our team is experienced with it already
 
 Handlebars

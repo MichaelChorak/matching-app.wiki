@@ -90,18 +90,18 @@ During development, socket.io serves the client automatically for us, as we’ll
 
 That will install the module and add the dependency to package.json. Now let’s edit index.js to add it:
 
-`const app = require('express')();
-const http = require('http').Server(app);
-const io = require('socket.io')(http);
+`const app = require('express')();`
+`const http = require('http').Server(app);`
+`const io = require('socket.io')(http);`
 
-app.get('/', (req, res) => {
-  res.sendFile(__dirname + '/index.html');
-});
+`app.get('/', (req, res) => {`
+  `res.sendFile(__dirname + '/index.html');`
+`});`
 
-io.on('connection', (socket) => {
-  console.log('a user connected');
-});
+`io.on('connection', (socket) => {`
+  `console.log('a user connected');`
+`});`
 
-http.listen(3000, () => {
-  console.log('listening on *:3000');
-});`
+`http.listen(3000, () => {`
+ ` console.log('listening on *:3000');`
+`});`

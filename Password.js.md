@@ -11,9 +11,12 @@ It allows us to authenticate against the single sign-on using OAuth providers fo
 * Possible to implement custom strategies 
 * Does not mount routes in application 
 * Lightweight code base
-## Implementation 
+# Implementation 
 Most tutorials and guides that are totally or partially about passport.js use mongoose, which is why I consider it a vital package to the workings of password.js.
-### Installation 
+## Installation 
 A simple ``npm install passport`` will do.
-### Basic authentication
+## Basic authentication
 Authenticating with passport is done by calling ``passport.authenticate()`` and telling it what 'strategy' to use. It's [Connect](https://github.com/senchalabs/connect#readme) middleware. A fail will respond a ``401`` status. A success with call the next handler and the ``req.user`` property will be set to the now authenticated user, and you can redirect to the rest of the website.
+## Serializing
+Passport also needs to serialize and deserialize user instances from a session store in order to support login sessions. So htat every subsequent rquest will not contain the user credentials. It provides two methods for this purpose; ``serializeUser`` and ``deserializeUser``
+

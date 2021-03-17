@@ -16,7 +16,7 @@ Once it’s installed you can create an index.js file that will set up our appli
 const http = require('http').createServer(app);
 
 app.get('/', (req, res) => {
-  res.send('<h1>Hello world</h1>');
+  res.send('Hello world');
 });
 
 http.listen(3000, () => {

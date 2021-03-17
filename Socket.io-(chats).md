@@ -113,3 +113,7 @@ That will install the module and add the dependency to package.json. Now let’s
  ` console.log('listening on *:3000');`
 
 `});`
+
+And we have to put some JS code within the js file:  (don't forget to link the js file!)
+
+`var socket = io();`

@@ -12,16 +12,16 @@ At first you will need to install express:
 
 Once it’s installed you can create an index.js file that will set up our application with the following code:
 
-`const app = require('express')();
-const http = require('http').createServer(app);
+`const app = require('express')();`
+`const http = require('http').createServer(app);`
 
-app.get('/', (req, res) => {
-  res.send('Hello world');
-});
+`app.get('/', (req, res) => {`
+`res.send('Hello world');`
+`});`
 
-http.listen(3000, () => {
-  console.log('listening on *:3000');
-});`
+`http.listen(3000, () => {`
+`console.log('listening on *:3000');`
+`});`
 
 This means that it:
 

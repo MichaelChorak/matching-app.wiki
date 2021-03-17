@@ -19,4 +19,6 @@ A simple ``npm install passport`` will do.
 Authenticating with passport is done by calling ``passport.authenticate()`` and telling it what 'strategy' to use. It's [Connect](https://github.com/senchalabs/connect#readme) middleware. A fail will respond a ``401`` status. A success with call the next handler and the ``req.user`` property will be set to the now authenticated user, and you can redirect to the rest of the website.
 ## Serializing
 Passport also needs to serialize and deserialize user instances from a session store in order to support login sessions. So htat every subsequent rquest will not contain the user credentials. It provides two methods for this purpose; ``serializeUser`` and ``deserializeUser``
+## Plan
+![inlogmodel](https://user-images.githubusercontent.com/43645871/111486198-93598280-8737-11eb-9cab-f0b543ee6448.jpg)
 

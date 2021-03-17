@@ -52,10 +52,10 @@ Next up is to put in some HTML for the display off the chat and some CSS.
 
 HTML: 
 within the body tags:
-`<ul id="messages"></ul>
-    <form id="form" action="">
-      <input id="input" autocomplete="off" /><button>Send</button>
-    </form>`
+`<ul id="messages"></ul>`
+    `<form id="form" action="">`
+      `<input id="input" autocomplete="off" /><button>Send</button>`
+    `</form>`
 
 And the following CSS:
 
@@ -69,3 +69,39 @@ And the following CSS:
       #messages { list-style-type: none; margin: 0; padding: 0; }
       #messages > li { padding: 0.5rem 1rem; }
       #messages > li:nth-child(odd) { background: #efefef; }`
+
+If you have installed nodemon and you have saved the changes the localhost on port 3000 will automatically change. If you have not installed nodemon restart the server by pressing Control + c and run `node index.js` again. When you refresh the page you will see:
+
+![Example of the chat in browser](https://socket.io/images/chat-3.png)
+
+For now we only have the HTML, CSS and some serverside code, but we haven't yet installed socket.io.
+
+### Integrating Socket.IO
+
+Socket.IO is composed of two parts:
+
+- A server that integrates with (or mounts on) the Node.JS HTTP Server socket.io
+- A client library that loads on the browser side socket.io-client
+
+During development, socket.io serves the client automatically for us, as we’ll see, so for now we only have to install one module:
+
+`npm install socket.io
+`
+
+That will install the module and add the dependency to package.json. Now let’s edit index.js to add it:
+
+`const app = require('express')();
+const http = require('http').Server(app);
+const io = require('socket.io')(http);
+
+app.get('/', (req, res) => {
+  res.sendFile(__dirname + '/index.html');
+});
+
+io.on('connection', (socket) => {
+  console.log('a user connected');
+});
+
+http.listen(3000, () => {
+  console.log('listening on *:3000');
+});`

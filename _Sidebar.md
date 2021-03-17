@@ -2,7 +2,7 @@
 * [Het concept](https://github.com/MichaelChorak/matching-app/wiki/Concept)
 * [Job stories](https://github.com/MichaelChorak/matching-app/wiki/Job-stories)
 * [Requirements List]()
-* [Wireframes]()
+* [Wireframes](https://github.com/MichaelChorak/matching-app/wiki/Wireframes)
 * [Code Standards](https://github.com/MichaelChorak/matching-app/wiki/Code-Standards)
 
 ### :books:**Research**

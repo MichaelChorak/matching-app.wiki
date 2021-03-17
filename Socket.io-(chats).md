@@ -117,3 +117,5 @@ That will install the module and add the dependency to package.json. Now let’s
 And we have to put some JS code within the js file:  (don't forget to link the js file!)
 
 `var socket = io();`
+
+For now we are only in the console.log and we see when the user gets connected. 

@@ -11,4 +11,4 @@ Some of those stratagies are featured, like passport for Twitter, Facebook, or G
 * Dynamic scope and permissions 
 * Pick and choose required strategies 
 * Implement custom strategies 
-* Does not mount routes in application Lightweight code bas
+* Does not mount routes in application Lightweight code base

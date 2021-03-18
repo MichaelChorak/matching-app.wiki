@@ -11,5 +11,7 @@
 ![Matching app detailpagina1](https://github.com/MichaelChorak/matching-app/blob/main/images/detailpagina.jpg)
 ![Matching app detailpagina2](https://github.com/MichaelChorak/matching-app/blob/main/images/detailpagina2.jpg)
 ![Matching app favorites](https://github.com/MichaelChorak/matching-app/blob/main/images/favorites.jpg)
+![Matching app profile](https://github.com/MichaelChorak/matching-app/blob/main/images/MyProfile.jpg)
+
 
 

@@ -4,3 +4,12 @@
 ![Matching app landingspagina](https://github.com/MichaelChorak/matching-app/blob/main/images/landingspagina.png)
 ![Matching app login](https://github.com/MichaelChorak/matching-app/blob/main/images/login.png)
 ![Matching app Chat](https://github.com/MichaelChorak/matching-app/blob/main/images/chat.png)
+![Matching app Menu](https://github.com/MichaelChorak/matching-app/blob/main/images/menu.jpg)
+![Matching app gerechten pagina / resultaten](https://github.com/MichaelChorak/matching-app/blob/main/images/begin%26resultaten.jpg)
+![Matching app filtermenu](https://github.com/MichaelChorak/matching-app/blob/main/images/filtermenu.jpg)
+![Matching app filtermenu uitgeklapt](https://github.com/MichaelChorak/matching-app/blob/main/images/filteren.jpg)
+![Matching app detailpagina1](https://github.com/MichaelChorak/matching-app/blob/main/images/detailpagina.jpg)
+![Matching app detailpagina2](https://github.com/MichaelChorak/matching-app/blob/main/images/detailpagina2.jpg)
+![Matching app favorites](https://github.com/MichaelChorak/matching-app/blob/main/images/favorites.jpg)
+
+

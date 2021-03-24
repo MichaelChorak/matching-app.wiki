@@ -13,5 +13,5 @@ We used two different fonts for our matching app.
 ![#F89D8A](https://github.com/MichaelChorak/matching-app/blob/main/images/%23F89D8A.png)  
 **#F8ECC4**  
 ![#F8ECC4](https://github.com/MichaelChorak/matching-app/blob/main/images/%23F8ECC4.png)  
-**#5B5B5B**  
+**#5B5B5B** _(Shadow)_  
 ![#5B5B5B](https://github.com/MichaelChorak/matching-app/blob/main/images/%235B5B5B.png)

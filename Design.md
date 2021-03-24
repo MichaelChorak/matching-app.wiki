@@ -3,6 +3,9 @@
 - Fonts
 - Colors
 
+## Favicon
+<img src="https://github.com/MichaelChorak/matching-app/blob/main/images/foodzenicon.png" width="200" height="auto">
+
 ## Fonts
 We used two different fonts for our matching app.
 ### - **Delighty**  
@@ -26,4 +29,4 @@ We used Merriweather for titles and paragraphs (all text)
 
 **#FFFFFF**: used as background color and buttons.  
 
-![#FFFFFF](https://github.com/MichaelChorak/matching-app/blob/main/images/%23FFFFFF.png)
+![#FFFFFF](https://github.com/MichaelChorak/matching-app/blob/main/images/%23FFFFFF.png)  

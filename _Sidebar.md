@@ -3,6 +3,7 @@
 * [Job stories](https://github.com/MichaelChorak/matching-app/wiki/Job-stories)
 * [Requirements List]()
 * [Wireframes](https://github.com/MichaelChorak/matching-app/wiki/Wireframes)
+* [Design](https://github.com/MichaelChorak/matching-app/wiki/Design)
 * [Code Standards](https://github.com/MichaelChorak/matching-app/wiki/Code-Standards)
 
 ### :books:**Research**

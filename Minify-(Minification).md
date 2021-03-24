@@ -1,6 +1,6 @@
-_Topic #3 - Minify assets that get send to the client_  
-_Set-up a small build chain that minifies code that get sends to the client._   
-_For example you can use UglifyJS or CSSNano to minify JavaScript or CSS._ - Sofya
+> _Topic #3 - Minify assets that get send to the client_  
+> _Set-up a small build chain that minifies code that get sends to the client._   
+> _For example you can use UglifyJS or CSSNano to minify JavaScript or CSS._ - Sofya
 
 ### **What is Minification?**  
 Minification is a way in which code and formatting in web pages and script files are minimized (reducing size).   

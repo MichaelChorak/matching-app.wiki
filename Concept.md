@@ -1,8 +1,5 @@
 # Concept
-Een matching-app waarmee je gerechten / recepten kan delen met anderen. Als gebruiker log je in, maak je een profiel (account) en kan je je eigen gerecht delen met anderen op dit platform. Een andere gebruiker is bijvoorbeeld op zoek naar een gerecht uit een bepaald land en kan hierop filteren, vervolgens worden er resultaten getoond met zijn voorkeuren qua gerechten (bijv. filteren op recepten uit Japan (meerdere filters zijn mogelijk). Zodra er een actie uitgevoerd wordt op dat gekozen gerecht (bijv. je slaat het recept op of laat een comment achter), dan word je met deze persoon gematcht en kan je starten met chatten. 
+FoodZen is a matching app that allows you to share dishes / recipes with others. As a user you log in, create a profile (account) and you can share your own dish with others on this platform. For example, another user is looking for a dish from a certain country and can filter on this, then results are shown with his preferences in terms of dishes (e.g. filter on recipes from Japan (multiple filters are possible). As soon as an action is performed on that chosen dish (e.g. you save the recipe), you are matched with this person and can start chatting. 
 
-Vereisten:
-- Je kan per dag met maximaal 3 andere gebruikers matchen
-
-### Doelgroep
-Onze doelgroep is mensen die houden van eten het delen van lekkere gerechten.
+### Target group
+Our target group is people who love food sharing tasty dishes.

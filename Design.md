@@ -1,5 +1,5 @@
 # The Design of FoodZen
-> For Foodzen, we decided to go with bold fonts and a nude & rosy palette.
+> For Foodzen, we decided to go with bold fonts and a nude & rosy color palette.
 - Fonts
 - Colors
 

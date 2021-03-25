@@ -1,4 +1,4 @@
-# Fetch API
+# Fetch a public external API from the server and render that data
 De Fetch API biedt een JavaScript-interface dat toegang geeft voor het manipuleren van delen van de HTTP Pipeline. Hiermee kan er met de methode `fetch()` netwerkverzoeken gedaan worden die lijken op XMLHttpRequest (XHR). De nieuwe API biedt een krachtige en flexibele set functies, waarmee er gegevens opgehaald kan worden vanuit bronnen/ database.
 
 Fetch methode:

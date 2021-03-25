@@ -57,8 +57,9 @@ module.exports = {
 ```
 When I ran ```postcss style.css > output.css``` I finally got a win!   
 The terminal gave me no errors and I saw the output.css was successfully created.
-When I looked at the files in my explorer we can see that we file had been reduced with 2kb, which is amazing cause this is the same css code.
-reducefile.png
+When I looked at the files in my explorer we can see that we file had been reduced with 2kb, which is amazing cause this is the same css code.  
+
+![reducingsize](https://user-images.githubusercontent.com/70442106/112540107-1458ef80-8db2-11eb-99d7-b8b38db7fc06.png)
 
 # Minify Our Javascript
 
@@ -126,7 +127,8 @@ which fixes the problem. We run `node uglify.js` again and get the following in 
 File was successfully saved.
 ```
 
-When we open the output.min.js file we have a minified javascript file of the script.js file! 🥳
+When we open the output.min.js file we have a minified javascript file of the script.js file! 🥳  
+![uglifyreduce](https://user-images.githubusercontent.com/70442106/112541756-0efca480-8db4-11eb-891d-94eff0e56120.png)
 
 **Sources**   
 [UglifyJs with node](https://blog.kevinchisholm.com/javascript/node-js/getting-started-with-the-uglify-js-node-js-module/)  

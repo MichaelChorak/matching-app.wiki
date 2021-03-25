@@ -12,7 +12,7 @@
 ### :books: **Topics Research**
 * [Password.js](https://github.com/MichaelChorak/matching-app/wiki/Password.js)
 * [MVC](https://github.com/MichaelChorak/matching-app/wiki/MVC)
-* [Fetch a public external API from the server and render that data](https://github.com/MichaelChorak/matching-app/wiki/Fetch-a-public-external-API-from-the-server-and-render-that-data)
+* [External API: Fetch](https://github.com/MichaelChorak/matching-app/wiki/External-API:-Fetch)
 * [Socket.io (chats)](https://github.com/MichaelChorak/matching-app/wiki/Socket.io-(chats))
 * [Minify (Minification)](https://github.com/MichaelChorak/matching-app/wiki/Minify-(Minification)) 
 

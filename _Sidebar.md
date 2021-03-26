@@ -9,6 +9,9 @@
 * [Code Standards](https://github.com/MichaelChorak/matching-app/wiki/Code-Standards)
 * [Git Strategy](https://github.com/MichaelChorak/matching-app/wiki/Git-Strategy)
 
+### Technology
+* [NPM packages](https://github.com/MichaelChorak/matching-app/wiki/NPM-Packages)
+
 ### :books: **Topics Research**
 * [Password.js](https://github.com/MichaelChorak/matching-app/wiki/Password.js)
 * [MVC](https://github.com/MichaelChorak/matching-app/wiki/MVC)

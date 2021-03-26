@@ -28,7 +28,10 @@ To create a hash I only need to call a function, give it the password and have b
 
 ### Basic authentication
 Authenticating with passport is done by calling ``passport.authenticate()`` and telling it what 'strategy' to use. It's [Connect](https://github.com/senchalabs/connect#readme) middleware. A fail will respond a ``401`` status. A success with call the next handler and the ``req.user`` property will be set to the now authenticated user, and you can redirect to the rest of the website.
+## Warning flashing 
+I made sure that if the user has filled in the wrong username or password, or tries using a username that's already taken, that it gets explained to the user why they are not redirected to the main page. 
 
+I did this by sending a message to renders of login or register. These messages are normally empty, but are filled upon being brought there with a ``` return done (null, false, req.flash('message', 'message itself!')```
 ## Serializing
 Passport also needs to serialize and deserialize user instances from a session store in order to support login sessions. So that every subsequent request will not contain the user credentials. It provides two methods for this purpose; ``serializeUser`` and ``deserializeUser``
 ## Plan

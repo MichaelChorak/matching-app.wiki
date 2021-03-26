@@ -1,10 +1,11 @@
 # Fetch a public external API from the server and render that data
-De Fetch API biedt een JavaScript-interface dat toegang geeft voor het manipuleren van delen van de HTTP Pipeline. Hiermee kan er met de methode `fetch()` netwerkverzoeken gedaan worden die lijken op XMLHttpRequest (XHR). De nieuwe API biedt een krachtige en flexibele set functies, waarmee er gegevens opgehaald kan worden vanuit bronnen/ database.
+The Fetch API provides a JavaScript interface that provides access to manipulate parts of the HTTP Pipeline. This allows the fetch () method to make a network requests similar to XMLHttpRequest (XHR). The new API offers a powerful and flexible set of functions, with which data can be retrieved from sources / database.
 
-Fetch methode:
-“De methode fetch () heeft één verplicht argument, het pad naar de bron die je wilt ophalen. Het retourneert een belofte die een oplossing biedt voor het antwoord op dat verzoek, of het nu succesvol is of niet. U kunt ook optioneel een init options -object doorgeven als het tweede argument (zie Request). (Developer Mozilla, 2021)”
+Fetch method: 
+“The fetch() method takes one mandatory argument, the path to the resource you want to fetch. It returns a Promise that resolves to the Response to that request, whether it is successful or not. You can also optionally pass in an init options object as the second argument (see Request). (Developer Mozilla, 2021)”
 
-Fetch methode voorbeeld
+
+Fetch method example
 ```javascript
 fetch('./api/some.json')
   .then(

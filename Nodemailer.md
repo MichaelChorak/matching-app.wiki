@@ -24,14 +24,16 @@ when the package is added, you can start using Nodemailer
 
 First, we have to create a transporter which regulates the request.
 
+```
+  let transporter = nodemailer.createTransport({
+    service: 'gmail',
+    auth: {
+      user: process.env.EMAIL,
+      pass: process.env.EMAIL_PASS
+    }
+  });
+````
 
-```  let transporter = nodemailer.createTransport({`
-    `service: 'gmail',`
-    `auth: {`
-      `user: process.env.EMAIL,`
-      `pass: process.env.EMAIL_PASS`
-    `}`
-  `});
 
 
 You have to choose a service provider which in this case is 'gmail'.

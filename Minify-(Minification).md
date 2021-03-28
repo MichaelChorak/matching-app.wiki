@@ -8,7 +8,7 @@ It is a method used to reduce loading time.
 Minification drastically improves the speed of the website and its accessibility,  
 which links directly to a better user experience.
 
-### **Why is Minification useful?  
+### **Why is Minification useful?**  
 When coding you use a lot of whitespaces, comments or code to make it clear for yourself but also for someone else who reads your code. The browser does not need these points to understand the code, so for the client-side they are irrelevant. They can only cause additional network traffic without providing any functional benefit to the output.
 
 

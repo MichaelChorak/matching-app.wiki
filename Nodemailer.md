@@ -3,7 +3,8 @@
 __Nodemailer__ is a module for Node applications which makes sending emails easy.
 
 The features of Nodemailer
-[x] Wejo
+
+ - [x] Wejo
 
 ## How to use Nodemailer?
 

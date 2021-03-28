@@ -25,7 +25,7 @@ when the package is added, you can start using Nodemailer
 First, we have to create a transporter which regulates the request.
 
 
-`  let transporter = nodemailer.createTransport({`
+```  let transporter = nodemailer.createTransport({`
     `service: 'gmail',`
     `auth: {`
       `user: process.env.EMAIL,`
@@ -45,7 +45,7 @@ After that we have to setup the Nodemailer options:
     subject: req.body.subject,
     text: req.body.message
   }
-`
+```
 
 Pretty straightforward, choose the sender and then with bodyParser we obtain the data from the form and implent it in the mailoptions.
 Once we filled the form, pressed submit then a checks rollout to check if the email has been succesfully send.

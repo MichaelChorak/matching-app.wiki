@@ -22,4 +22,4 @@
 
 ### ✔️ **Topics implemented**
 * [Minifying CSS & Javascript](https://github.com/MichaelChorak/matching-app/wiki/Minifying-CSS-&-Javascript)
-
+* [Nodemailer](https://github.com/MichaelChorak/matching-app/wiki/Nodemailer)

@@ -39,13 +39,14 @@ We have to authenticate an account which the emails will be send from, the data 
 
 After that we have to setup the Nodemailer options:
 
-`  let mailOptions = {`
-    `from: process.env.EMAIL,`
-    `to: req.body.email,`
-    `subject: req.body.subject,`
-    `text: req.body.message`
-  `}`
+  ` let mailOptions = {
+    from: process.env.EMAIL,
+    to: req.body.email,
+    subject: req.body.subject,
+    text: req.body.message
+  }
 `
+
 Pretty straightforward, choose the sender and then with bodyParser we obtain the data from the form and implent it in the mailoptions.
 Once we filled the form, pressed submit then a checks rollout to check if the email has been succesfully send.
 

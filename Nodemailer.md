@@ -41,7 +41,8 @@ We have to authenticate an account which the emails will be send from, the data 
 
 After that we have to setup the Nodemailer options:
 
-  ``` let mailOptions = {
+```
+let mailOptions = {
     from: process.env.EMAIL,
     to: req.body.email,
     subject: req.body.subject,

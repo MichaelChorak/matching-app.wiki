@@ -14,6 +14,7 @@
 * [Databases](https://github.com/MichaelChorak/matching-app/wiki/Databases)
 
 ### :books: **Topics Research**
+* [Nodemailer](https://github.com/MichaelChorak/matching-app/wiki/Nodemailer)
 * [Password.js](https://github.com/MichaelChorak/matching-app/wiki/Password.js)
 * [MVC](https://github.com/MichaelChorak/matching-app/wiki/MVC)
 * [External API: Fetch](https://github.com/MichaelChorak/matching-app/wiki/External-API:-Fetch)

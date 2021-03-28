@@ -31,7 +31,8 @@ First, we have to create a transporter which regulates the request.
       `user: process.env.EMAIL,`
       `pass: process.env.EMAIL_PASS`
     `}`
-  `});`
+  `});
+
 
 You have to choose a service provider which in this case is 'gmail'.
 We have to authenticate an account which the emails will be send from, the data is stored in a dotenv file in this case.
@@ -44,7 +45,7 @@ After that we have to setup the Nodemailer options:
     `subject: req.body.subject,`
     `text: req.body.message`
   `}`
-
+`
 Pretty straightforward, choose the sender and then with bodyParser we obtain the data from the form and implent it in the mailoptions.
 Once we filled the form, pressed submit then a checks rollout to check if the email has been succesfully send.
 

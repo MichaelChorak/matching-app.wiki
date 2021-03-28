@@ -53,17 +53,19 @@ let mailOptions = {
 Pretty straightforward, choose the sender and then with bodyParser we obtain the data from the form and implent it in the mailoptions.
 Once we filled the form, pressed submit then a checks rollout to check if the email has been succesfully send.
 
-`  transporter.sendMail(mailOptions, (err, data) => {`
-    `if(err) {`
-      `console.log('Error occured');`
-    `} else {`
-      `console.log('email sent!');`
-    `}`
-  `});`
-  `res.render('contact', {`
-    `title: 'Email succesfully send'`
-  `});`
-`});`
+```
+  transporter.sendMail(mailOptions, (err, data) => {
+    if(err) {
+      console.log('Error occured');
+    } else {
+      console.log('email sent!');
+    }
+  });
+  res.render('contact', {
+    title: 'Email succesfully send'
+  });
+});
+```
 
 We make use of the 'sendMail' functions and add parameters to ths function. 
 When a (err) occurs, we let it log in the console, if the mail succeeds, we also let that know in the console. 

@@ -15,7 +15,7 @@
 
 ### :books: **Topics Research**
 * [Nodemailer](https://github.com/MichaelChorak/matching-app/wiki/Nodemailer)
-* [Password.js](https://github.com/MichaelChorak/matching-app/wiki/Password.js)
+* [Passport.js](https://github.com/MichaelChorak/matching-app/wiki/Logging-in-using-Passport.JS-and-bCryptJS)
 * [MVC](https://github.com/MichaelChorak/matching-app/wiki/MVC)
 * [External API: Fetch](https://github.com/MichaelChorak/matching-app/wiki/External-API:-Fetch)
 * [Socket.io (chats)](https://github.com/MichaelChorak/matching-app/wiki/Socket.io-(chats))

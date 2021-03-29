@@ -11,7 +11,7 @@ Below you will find all packages:
 * [MongoDb NPM](https://www.npmjs.com/package/mongodb);
 * [Mongoose NPM](https://www.npmjs.com/package/mongoose);
 * [Dotenv NPM](https://www.npmjs.com/package/dotenv);
-* [HTTP](https://www.npmjs.com/package/http-server);
+* [HTTP NPM](https://www.npmjs.com/package/http-server);
 * [Passport NPM](https://www.npmjs.com/package/passport);
 * [Path NPM](https://www.npmjs.com/package/path);
 * [bcryptjs NPM](https://www.npmjs.com/package/bcryptjs);

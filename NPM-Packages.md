@@ -16,6 +16,6 @@ Below you will find all packages:
 * [Path NPM](https://www.npmjs.com/package/path);
 * [bcryptjs NPM](https://www.npmjs.com/package/bcryptjs);
 * [connect-flash NPM](https://www.npmjs.com/package/connect-flash);
-* [Nodemailer](https://nodemailer.com/about/);
-* [Eslint](https://www.npmjs.com/package/eslint).
+* [Nodemailer NPM](https://nodemailer.com/about/);
+* [Eslint NPM](https://www.npmjs.com/package/eslint).
 

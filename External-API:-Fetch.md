@@ -27,11 +27,32 @@ fetch('./api/some.json')
   });
 ```
 
+## Cross-origin requests
+“Cross-Origin Resource Sharing (CORS) is an HTTP-header based mechanism that allows a server to indicate any other origins (domain, scheme, or port) than its own from which a browser should permit loading of resources. (Developer mozilla, 2021)”
+- Uses XMLHttpRequest to make a request
+- “Fetch (and XMLHttpRequest) follow the same-origin policy. This means that browsers restrict cross-origin HTTP requests from within scripts. (Developers.Google)”
+
+Example Cross-origin requests:
+``` JavaScript
+// From http://foo.com/
+fetch('http://bar.com/data.json')
+.then(function(response) {
+  // Do something with response
+});
+```
 ## Bronnen
-Developer Mozilla (2021). Fetch API. Geraadpleegd van, 
+Developer Mozilla (2021). Fetch API. Retrieved from, 
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API 
 
-Using fetch
+Developer Mozilla (2021). Using fetch. Retrieved from,
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch 
 
+Developer Mozilla (2021). Cross-Origin Resource Sharing (CORS). Retrieved from,
+https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+
+Developers Google (2021). Introduction to Fetch. Retrieved from,
 https://developers.google.com/web/updates/2015/03/introduction-to-fetch 
+
+Developers Google (2021). Working with the Fetch API. Retrieved from,
+https://developers.google.com/web/ilt/pwa/working-with-the-fetch-api 
+ 

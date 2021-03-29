@@ -1,9 +1,8 @@
 # Fetch a public external API from the server and render that data
 The Fetch API provides a JavaScript interface that provides access to manipulate parts of the HTTP Pipeline. This allows the fetch () method to make a network requests similar to XMLHttpRequest (XHR). The new API offers a powerful and flexible set of functions, with which data can be retrieved from sources / database.
 
-Fetch method: 
-“The fetch() method takes one mandatory argument, the path to the resource you want to fetch. It returns a Promise that resolves to the Response to that request, whether it is successful or not. You can also optionally pass in an init options object as the second argument (see Request). (Developer Mozilla, 2021)”
-
+How does Fetch method work: 
+In the fetch (“”) method, you provide a required argument, usually to a file name or http link where the data come from. It returns a promise with which a request is made, here it is checked whether it is successful or not. If not, the error is caught in the `.catch` and then displays the error message.
 
 Fetch method example
 ```javascript
@@ -28,7 +27,7 @@ fetch('./api/some.json')
 ```
 
 ## Cross-origin requests
-“Cross-Origin Resource Sharing (CORS) is an HTTP-header based mechanism that allows a server to indicate any other origins (domain, scheme, or port) than its own from which a browser should permit loading of resources. (Developer mozilla, 2021)”
+To admit the data from the browser, this will based on the HTTP-header where you can provide domain, scheme or port.
 - Uses XMLHttpRequest to make a request
 - “Fetch (and XMLHttpRequest) follow the same-origin policy. This means that browsers restrict cross-origin HTTP requests from within scripts. (Developers.Google)”
 

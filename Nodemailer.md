@@ -72,4 +72,7 @@ When a (err) occurs, we let it log in the console, if the mail succeeds, we also
 Once the email has been send, the user will be redirected to the contact page again. 
 
 
-
+### Used sources
+* Reinman, A. (z.d.). Nodemailer :: Nodemailer. Nodemailer. Geraadpleegd op 29 maart 2021, van https://nodemailer.com/message
+* Reinman, A. (z.d.). Nodemailer :: Nodemailer. Nodemailer. Geraadpleegd op 29 maart 2021, van https://nodemailer.com/about/
+* Send email templates with Nodemailer - Nodejs. (2019, 26 februari). [Video]. YouTube. https://www.youtube.com/watch?v=38aE1lSAJZ8

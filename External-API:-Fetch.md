@@ -2,7 +2,7 @@
 The Fetch API provides a JavaScript interface that provides access to manipulate parts of the HTTP Pipeline. This allows the fetch () method to make a network requests similar to XMLHttpRequest (XHR). The new API offers a powerful and flexible set of functions, with which data can be retrieved from sources / database.
 
 ## How does Fetch method work:
-In the fetch (“”) method, you provide a required argument, usually to a file name or http link where the data come from. It returns a promise with which a request is made, here it is checked whether it is successful or not. If not, the error is caught in the `.catch` and then displays the error message.
+In the fetch (“”) method, you provide a required argument, usually to a file name or http link where the data come from. It returns a promise with which a request is made, here it is checked whether it is successful or not. If not, the error is caught in the `.catch` and will displays the error message.
 
 Fetch method example
 ```javascript

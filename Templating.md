@@ -7,3 +7,19 @@ Features:
 * Repeat rendering data
 * Both server JS and browser support
 * Simple syntax
+
+## Use EJS
+
+Install
+```command line 
+npm install ejs
+```
+
+Require ejs in your server.js file
+```javascript
+let ejs = require('ejs');
+```
+
+
+## Source
+[EJS](https://ejs.co)

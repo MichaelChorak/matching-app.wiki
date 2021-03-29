@@ -14,6 +14,8 @@ beginnen met een _kleine letter_ en het tweede woord met een _hoofdletter_.
 * 
 
 ### EJS
-
+* We gebruiken de map views voor de ejs bestanden;
+* De map partials wordt gebruikt voor de head, header en footer bestanden;
+* Alle overige bestanden staan in de views met een duidelijke titel van de pagina.
 
 

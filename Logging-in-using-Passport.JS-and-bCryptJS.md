@@ -37,3 +37,6 @@ Passport also needs to serialize and deserialize user instances from a session s
 ## Plan
 ![inlogmodel](https://user-images.githubusercontent.com/43645871/111486198-93598280-8737-11eb-9cab-f0b543ee6448.jpg)
 
+## Source
+* [PassportJS & bcrypt hashing](https://code.tyutsplus.com/tutorials/authenticating-nodejs-applications-with-passport--cms-21619)
+

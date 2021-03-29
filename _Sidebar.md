@@ -12,6 +12,7 @@
 ### Technology
 * [NPM packages](https://github.com/MichaelChorak/matching-app/wiki/NPM-Packages)
 * [Databases](https://github.com/MichaelChorak/matching-app/wiki/Databases)
+* Templating
 
 ### :books: **Topics Research**
 * [Nodemailer](https://github.com/MichaelChorak/matching-app/wiki/Nodemailer)

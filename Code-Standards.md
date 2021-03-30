@@ -23,3 +23,13 @@ with a _small letter_ and end with a _capital letter_;
 
 ### Formatters
 
+
+### Linter
+Rules
+     "semi": ["error", "always"],
+        "quotes": ["error", "double"],
+        "camelcase": ["error", { "properties": "always" }],
+        "block-spacing": ["error", "always"],
+        "comma-spacing": ["error", { "before": false, "after": true }],
+        "no-mixed-spaces-and-tabs": ["error", "smart-tabs"]
+    }

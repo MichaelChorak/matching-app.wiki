@@ -1,5 +1,5 @@
 ## :floppy_disk: **Matching-app**
-* [Het Concept](https://github.com/MichaelChorak/matching-app/wiki/Concept)
+* [The Concept](https://github.com/MichaelChorak/matching-app/wiki/Concept)
 * [Job stories](https://github.com/MichaelChorak/matching-app/wiki/Job-stories)
 * [Requirements List](https://github.com/MichaelChorak/matching-app/wiki/Requirements-List)
 * [Wireframes](https://github.com/MichaelChorak/matching-app/wiki/Wireframes)

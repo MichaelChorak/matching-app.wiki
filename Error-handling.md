@@ -14,6 +14,18 @@ Dit wordt vaak gebruikt in node.js, omdat de meeste fouten asynchroon zijn. Het 
 ``` javascript
 callback(new Error('something bad happened'));
 ```
+
+try catch finally <br>
+voorbeeld code 2: 
+``` javascript 
+try {
+  // code that we will 'try' to run
+} catch(error) {
+  // code to run if there are any problems
+} finally {
+  // run this code no matter what the previous outcomes
+}
+```
 ## Operational errors
 Operational errors zijn fouten die tijdens runtime kunnen voorkomen. Dit hoeft niet te beteken dat er een bug in het programma zit. Echter kunnen problemen ontstaan in het systeem zelf, bijvoorbeeld bij onvoldoende geheugen, systeemconfiguratie (wanneer route niet goed gekoppeld zijn), netwerk (server op afstand).<br>
 **Voorbeelden:**

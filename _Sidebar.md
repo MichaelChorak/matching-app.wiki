@@ -21,6 +21,7 @@
 * [External API: Fetch](https://github.com/MichaelChorak/matching-app/wiki/External-API:-Fetch)
 * [Socket.io (chats)](https://github.com/MichaelChorak/matching-app/wiki/Socket.io-(chats))
 * [Minify (Minification)](https://github.com/MichaelChorak/matching-app/wiki/Minify-(Minification)) 
+* [Error handling](https://github.com/MichaelChorak/matching-app/wiki/Error-handling)
 
 ### ✔️ **Topics implemented**
 * [Minifying CSS & Javascript](https://github.com/MichaelChorak/matching-app/wiki/Minifying-CSS-&-Javascript)
